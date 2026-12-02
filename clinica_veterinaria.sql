@@ -1,4 +1,5 @@
-
+CREATE DATABASE clinica_veterinaria;
+USE clinica_veterinaria;
 
 CREATE TABLE clientes (
     id_cliente SERIAL PRIMARY KEY,
